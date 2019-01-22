@@ -1,12 +1,4 @@
-Welcome to the PHP Framework Wiki!
+GitHub Wiki (or Gollum) apparently doesn't support directories. Therefore, this wiki cannot work.<br/>
+It is currently being migrated to GitHub Pages. Please come back later.<br/>
 
-This wiki aim to help you (the developer) getting started with the framework quickly and to provide all the documentation needed to develop modules and web applications.<br/>
-Feel free to contribute to this Wiki and the Framework!<br/>
-
-Categories:<br/>
-[Getting started](quickstart/Home)<br/>
-[Functions](functions/Home)<br/>
-[Modules](modules/Home)<br/>
-[Theme](theme/Home)<br/>
-
-Current official Framework version: 2.0
+We're sorry for that.
